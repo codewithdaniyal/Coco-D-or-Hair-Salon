@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>COCO D'OR | Architectural Hair Artistry</title>
+<meta content="Coco D'or - Where hair becomes art. High-fashion architectural salon experiences." name="description"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=DM+Sans:ital,wght@0,300;0,400;1,300&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#b9934b', // custom_color
+            ink: '#1C1B19',
+            sand: '#F5F0E8',
+            paper: '#FDFCF9',
+            linen: '#EDE6D6',
+          },
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            body: ['DM Sans', 'sans-serif'],
+          },
+          borderRadius: {
+            'none': '0',
+            'sm': '2px',
+            'DEFAULT': '4px', // ROUND_FOUR
+            'md': '6px',
+            'lg': '8px',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    .vertical-rl { writing-mode: vertical-rl; }
+    .text-xxs { font-size: 0.6rem; }
+    .text-tiny { font-size: 0.55rem; }
+    .tracking-widest-extra { letter-spacing: 0.25em; }
+    .gold-underline { position: relative; }
+    .gold-underline::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background-color: #b9934b;
+      transition: width 0.4s ease;
+    }
+    .gold-underline:hover::after { width: 100%; }
+    
+    /* Custom Scroller Line */
+    #scroll-indicator {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      height: 1px;
+      background-color: #b9934b;
+      width: 0%;
+      z-index: 100;
+      transition: width 0.1s linear;
+    }
+
+    .dotted-leader {
+      flex-grow: 1;
+      border-bottom: 1px dotted #b9934b;
+      margin: 0 10px;
+      position: relative;
+      top: -5px;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink font-sans selection:bg-brand selection:text-white">
+<!-- BEGIN: Scroll Progress -->
+<div id="scroll-indicator"></div>
+<!-- END: Scroll Progress -->
+<!-- BEGIN: Navigation -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-paper/90 backdrop-blur-sm border-b border-linen py-4 px-6 flex justify-between items-center" data-purpose="main-nav">
+<div class="flex items-center space-x-4">
+<div class="flex flex-col text-xxs tracking-tighter leading-[0.7rem] font-bold">
+<span>C</span><span>O</span><span>C</span><span>O</span>
+</div>
+<div class="w-[2px] h-8 bg-brand"></div>
+<div class="font-serif italic text-xl tracking-tight">D'OR</div>
+</div>
+<div class="flex items-center space-x-6">
+<a class="text-tiny font-bold tracking-widest text-brand uppercase" href="#">WA</a>
+<a class="text-tiny font-bold tracking-widest text-brand uppercase" href="#">IG</a>
+<a class="bg-brand text-ink text-tiny font-bold px-4 py-2 uppercase tracking-widest rounded-sm transition-transform active:scale-95" href="#">BOOK</a>
+</div>
+</nav>
+<!-- END: Navigation -->
+<main class="pt-16">
+<!-- BEGIN: Hero Section -->
+<section class="min-h-screen flex flex-col md:flex-row overflow-hidden" data-purpose="hero">
+<!-- Left Column (35%) -->
+<div class="w-full md:w-[35%] bg-paper relative flex flex-col justify-center px-12 py-20 border-r border-linen">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 py-10 flex flex-col items-center">
+<span class="vertical-rl text-tiny font-bold tracking-widest text-brand">COLOUR · CUT · PERM · CARE</span>
+</div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14rem] font-serif text-linen opacity-60 pointer-events-none select-none">
+          01
+        </div>
+<div class="relative z-10">
+<h1 class="text-6xl md:text-7xl font-light mb-6">
+            Where <span class="font-serif italic font-normal">Hair</span><br/>
+<span class="text-brand font-serif italic">Becomes</span><br/>
+            Art.
+          </h1>
+<div class="w-12 h-[1px] bg-brand mb-4"></div>
+<p class="text-[0.78rem] font-body font-light text-gray-600 mb-8 max-w-xs leading-relaxed">
+            Architectural precision meets bespoke luxury. Our artisans curate silhouettes that define the modern individual.
+          </p>
+<div class="flex flex-col space-y-4">
+<a class="text-sm font-medium flex items-center group" href="#">
+<span class="gold-underline italic">→ Reserve your appointment</span>
+</a>
+<a class="text-sm font-medium flex items-center group" href="#">
+<span class="gold-underline italic">→ Message on WhatsApp</span>
+</a>
+</div>
+<div class="mt-20 flex space-x-8 border-t border-linen pt-6">
+<div>
+<div class="text-lg font-serif">5★</div>
+<div class="text-tiny uppercase tracking-widest opacity-50">Rating</div>
+</div>
+<div class="border-l border-linen pl-8">
+<div class="text-lg font-serif">10+</div>
+<div class="text-tiny uppercase tracking-widest opacity-50">Artisans</div>
+</div>
+<div class="border-l border-linen pl-8">
+<div class="text-lg font-serif">2K+</div>
+<div class="text-tiny uppercase tracking-widest opacity-50">Clients</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (65%) -->
+<div class="w-full md:w-[65%] relative">
+<img alt="High-fashion salon interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBsP23TZe_K2AwKPL8p9mFVu8Hr3fqB-mQU1JEhCD167SKDar5TTP6Wa0-iQReqj-xhhRXoh4MDLIBfjBtEmxl4dkIDmQXYBxxVuzCsf8-taYtR1I0ZLs9H36Xzl0mQZOofDht_xDEoWm7QsGp_lUn2xBs2bvFdZo4y8B_rBDqlZQ7vKqOfhZHMKW6G0qGUMcuW_7vkJ8XjiXwaN8pX0SpcQW3nucOK0rLQ5Gn9WzCvgp1UPeX-UVhR3ClLoeOnUJ6UarZv8b6jhM"/>
+<!-- Gold Badge -->
+<div class="absolute top-10 right-10 w-[90px] h-[90px] bg-brand flex items-center justify-center transform rotate-12 shadow-xl">
+<span class="text-white font-serif text-xl">5.0 ★</span>
+</div>
+<!-- Bottom Address Strip -->
+<div class="absolute bottom-0 left-0 w-full h-20 bg-paper/80 backdrop-blur-md flex items-center px-8 justify-between">
+<p class="text-xxs uppercase tracking-widest font-bold">37 Ultimo Road, Sydney NSW 2000</p>
+<a class="text-xxs uppercase tracking-widest font-bold border-b border-ink/20 pb-1" href="#">View on Google Maps →</a>
+</div>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: Transition Strip -->
+<section class="h-[120px] bg-ink flex items-center justify-center relative overflow-hidden" data-purpose="transition-quote">
+<div class="flex items-center space-x-8">
+<div class="w-[1px] h-[60px] bg-brand/50"></div>
+<h2 class="text-white font-serif italic text-xl md:text-2xl text-center px-4">
+          "Hair is the first thing people see — and the last thing they forget."
+        </h2>
+<div class="w-[1px] h-[60px] bg-brand/50"></div>
+</div>
+</section>
+<!-- END: Transition Strip -->
+<!-- BEGIN: Services Section -->
+<section class="bg-sand flex" data-purpose="services-listing" id="services">
+<aside class="w-[52px] bg-linen flex flex-col items-center py-12">
+<span class="vertical-rl text-tiny font-bold tracking-widest text-brand uppercase transform rotate-180">SERVICES &amp; PRICING</span>
+</aside>
+<div class="flex-1 px-8 md:px-20 py-20">
+<!-- Category Nav -->
+<nav class="flex flex-wrap gap-8 mb-16 border-b border-linen pb-6">
+<a class="text-xxs font-bold uppercase tracking-widest border-b-2 border-brand pb-2" href="#">Cut &amp; Styling</a>
+<a class="text-xxs font-bold uppercase tracking-widest text-ink/40 hover:text-ink transition-colors pb-2" href="#">Men's</a>
+<a class="text-xxs font-bold uppercase tracking-widest text-ink/40 hover:text-ink transition-colors pb-2" href="#">Colour</a>
+<a class="text-xxs font-bold uppercase tracking-widest text-ink/40 hover:text-ink transition-colors pb-2" href="#">Bleach</a>
+<a class="text-xxs font-bold uppercase tracking-widest text-ink/40 hover:text-ink transition-colors pb-2" href="#">Perm</a>
+<a class="text-xxs font-bold uppercase tracking-widest text-ink/40 hover:text-ink transition-colors pb-2" href="#">Treatments</a>
+</nav>
+<!-- Service List (Broadsheet style) -->
+<div class="space-y-4 max-w-5xl">
+<!-- Row 1 Featured -->
+<div class="flex items-center group py-4 hover:bg-linen/50 transition-colors px-2">
+<span class="text-tiny font-bold text-brand w-8">01.</span>
+<div class="flex flex-col">
+<span class="text-lg font-serif italic font-medium">◆ Signature Sculpted Cut</span>
+<span class="text-xxs uppercase tracking-tighter opacity-50">60-90 MINS</span>
+</div>
+<div class="dotted-leader"></div>
+<span class="text-lg font-serif font-bold text-brand">$185</span>
+<button class="ml-10 w-8 h-8 rounded-full border border-brand text-brand flex items-center justify-center hover:bg-brand hover:text-white transition-all">+</button>
+</div>
+<!-- Row 2 -->
+<div class="flex items-center group py-4 px-2">
+<span class="text-tiny font-bold text-ink/40 w-8">02.</span>
+<div class="flex flex-col">
+<span class="text-lg font-light">Director's Consultation &amp; Cut</span>
+<span class="text-xxs uppercase tracking-tighter opacity-50">60 MINS</span>
+</div>
+<div class="dotted-leader"></div>
+<span class="text-lg font-light">$220</span>
+<button class="ml-10 w-8 h-8 rounded-full border border-linen text-ink flex items-center justify-center hover:bg-brand hover:border-brand hover:text-white transition-all">+</button>
+</div>
+<!-- Row 3 Featured -->
+<div class="flex items-center group py-4 hover:bg-linen/50 transition-colors px-2">
+<span class="text-tiny font-bold text-brand w-8">03.</span>
+<div class="flex flex-col">
+<span class="text-lg font-serif italic font-medium">◆ Architectural Blow-Out</span>
+<span class="text-xxs uppercase tracking-tighter opacity-50">45 MINS</span>
+</div>
+<div class="dotted-leader"></div>
+<span class="text-lg font-serif font-bold text-brand">$95</span>
+<button class="ml-10 w-8 h-8 rounded-full border border-brand text-brand flex items-center justify-center hover:bg-brand hover:text-white transition-all">+</button>
+</div>
+<!-- Row 4 -->
+<div class="flex items-center group py-4 px-2">
+<span class="text-tiny font-bold text-ink/40 w-8">04.</span>
+<div class="flex flex-col">
+<span class="text-lg font-light">Creative Styling &amp; Up-do</span>
+<span class="text-xxs uppercase tracking-tighter opacity-50">75 MINS</span>
+</div>
+<div class="dotted-leader"></div>
+<span class="text-lg font-light">$140</span>
+<button class="ml-10 w-8 h-8 rounded-full border border-linen text-ink flex items-center justify-center hover:bg-brand hover:border-brand hover:text-white transition-all">+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Services Section -->
+<!-- BEGIN: Booking Section -->
+<section class="flex flex-col md:flex-row min-h-[600px]" data-purpose="booking-split" id="booking">
+<!-- Left: Form (60%) -->
+<div class="w-full md:w-3/5 bg-ink p-12 md:p-24 relative overflow-hidden">
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="text-[20rem] font-serif font-black text-white/[0.03] select-none tracking-tighter">BOOK</span>
+</div>
+<div class="relative z-10 max-w-md mx-auto md:mx-0">
+<h2 class="text-4xl font-serif text-white mb-12 italic">Secure your chair.</h2>
+<form class="space-y-8">
+<div>
+<input class="w-full bg-transparent border-0 border-b border-brand text-white placeholder:text-brand/40 focus:ring-0 focus:border-white transition-colors py-3 px-0 text-xs tracking-widest" placeholder="FULL NAME" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<input class="w-full bg-transparent border-0 border-b border-brand text-white placeholder:text-brand/40 focus:ring-0 focus:border-white transition-colors py-3 px-0 text-xs tracking-widest" placeholder="EMAIL ADDRESS" type="email"/>
+<input class="w-full bg-transparent border-0 border-b border-brand text-white placeholder:text-brand/40 focus:ring-0 focus:border-white transition-colors py-3 px-0 text-xs tracking-widest" placeholder="MOBILE NO." type="tel"/>
+</div>
+<div>
+<select class="w-full bg-transparent border-0 border-b border-brand text-white/50 focus:ring-0 focus:border-white py-3 px-0 text-xs tracking-widest uppercase">
+<option>SELECT SERVICE</option>
+<option>CUT &amp; STYLING</option>
+<option>COLOUR ARTISTRY</option>
+</select>
+</div>
+<button class="w-full bg-brand text-ink py-4 font-bold tracking-[0.2em] uppercase text-xs hover:brightness-110 transition-all rounded-sm" type="submit">Confirm Request</button>
+</form>
+</div>
+</div>
+<!-- Right: Info (Overlapping effect via Sand background) -->
+<div class="w-full md:w-2/5 bg-sand p-12 md:p-24 flex flex-col justify-center">
+<div class="space-y-10">
+<div class="flex items-center justify-between border-b border-linen pb-4 group cursor-pointer">
+<span class="text-xxs font-bold tracking-widest uppercase">Direct Portal</span>
+<span class="text-brand transform group-hover:translate-x-2 transition-transform">→</span>
+</div>
+<div class="flex items-center justify-between border-b border-linen pb-4 group cursor-pointer">
+<span class="text-xxs font-bold tracking-widest uppercase">WhatsApp Desk</span>
+<span class="text-brand transform group-hover:translate-x-2 transition-transform">→</span>
+</div>
+<div class="flex items-center justify-between border-b border-linen pb-4 group cursor-pointer">
+<span class="text-xxs font-bold tracking-widest uppercase">Instagram DM</span>
+<span class="text-brand transform group-hover:translate-x-2 transition-transform">→</span>
+</div>
+<div class="flex items-center justify-between border-b border-linen pb-4 group cursor-pointer">
+<span class="text-xxs font-bold tracking-widest uppercase">Get Directions</span>
+<span class="text-brand transform group-hover:translate-x-2 transition-transform">→</span>
+</div>
+</div>
+<div class="mt-20">
+<p class="text-xxs font-body leading-loose text-ink/60 uppercase tracking-widest">
+            General Inquiries:<br/>
+<span class="text-ink font-bold">hello@cocodor.com</span>
+</p>
+</div>
+</div>
+</section>
+<!-- END: Booking Section -->
+<!-- BEGIN: Reviews Section -->
+<section class="py-24 px-6 bg-paper relative overflow-hidden" data-purpose="testimonials">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[20rem] font-serif text-linen/40 select-none pointer-events-none">
+        5.0
+      </div>
+<div class="max-w-6xl mx-auto relative z-10">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-serif">Kind Words.</h2>
+<div class="w-16 h-[1px] bg-brand mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Masonry Grid Emulation -->
+<div class="space-y-6">
+<div class="bg-linen p-8">
+<p class="font-body text-sm leading-relaxed italic mb-4">"The architectural approach to my cut was unlike anything I've experienced in Sydney. Pure precision."</p>
+<p class="text-xxs font-bold tracking-widest uppercase">— ELEANOR R.</p>
+</div>
+<div class="bg-sand p-6">
+<p class="font-body text-xs leading-relaxed italic">"The aesthetic of the salon matches the quality of the service. Impeccable."</p>
+</div>
+</div>
+<div class="space-y-6 md:pt-12">
+<div class="bg-paper border border-linen p-10 flex items-center justify-center">
+<p class="text-2xl font-serif italic text-brand text-center">"Hair is the canvas, they are the architects."</p>
+</div>
+<div class="bg-linen p-8">
+<p class="font-body text-sm leading-relaxed italic mb-4">"Booking was seamless. The result was transformative. Coco D'or is the only choice."</p>
+<p class="text-xxs font-bold tracking-widest uppercase">— JAMES T.</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="bg-sand p-8">
+<div class="flex text-brand mb-4">★★★★★</div>
+<p class="font-body text-sm leading-relaxed italic mb-4">"My colour has never looked more natural yet sophisticated. Thank you to the entire team."</p>
+<p class="text-xxs font-bold tracking-widest uppercase">— SOPHIA L.</p>
+</div>
+<div class="bg-linen p-6">
+<p class="font-body text-xs leading-relaxed italic">"A truly high-fashion experience from start to finish."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Reviews Section -->
+<!-- BEGIN: Location Section -->
+<section class="h-[70vh] relative overflow-hidden" data-purpose="location-map">
+<!-- Placeholder Map Background -->
+<div class="absolute inset-0 bg-gray-200">
+<img alt="Map View" class="w-full h-full object-cover grayscale opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyVDWWSsjoq1akYyixoqToT5aWfDBHOiawMaOb24OuyeyXo5qrgXcpWJsikoBFyfQzwVs7bH69je_H9TmRJCG2UP-DHah195kBSYVg5LYoASXlJ4svFF5aBWAvZ6Fdqq_SY7emXtjwrxc1kbijPeEE0QTg24po7p8WytrCjRRUjj370L-G4DVoA3KDCRCuU-w_ZolbsqQF2sOW6SP4iXuSng-EUFc_bJgfX8CE8Aeca8EopBd93tLNS2-vjDLwrW_PbuLMQ88NbXA"/>
+</div>
+<!-- Overlay Panels -->
+<div class="absolute inset-0 flex flex-col md:flex-row pointer-events-none">
+<div class="w-full md:w-1/3 h-full bg-paper/94 backdrop-blur-xl p-12 pointer-events-auto border-r-[3px] border-brand flex flex-col justify-between">
+<div>
+<div class="text-xxs tracking-[0.3em] font-bold text-brand mb-8 uppercase">THE STUDIO</div>
+<h3 class="text-3xl font-serif mb-4 italic">COCO D'OR</h3>
+<p class="text-sm font-body text-ink/70 leading-relaxed mb-10">
+              37 Ultimo Road<br/>
+              Haymarket, Sydney<br/>
+              NSW 2000
+            </p>
+<div class="space-y-2 mb-10">
+<div class="flex justify-between text-xxs font-bold tracking-widest opacity-60">
+<span>MON — FRI</span>
+<span>10AM — 8PM</span>
+</div>
+<div class="flex justify-between text-xxs font-bold tracking-widest opacity-60">
+<span>SATURDAY</span>
+<span>9AM — 6PM</span>
+</div>
+<div class="flex justify-between text-xxs font-bold tracking-widest opacity-60">
+<span>SUNDAY</span>
+<span>CLOSED</span>
+</div>
+</div>
+</div>
+<button class="w-full py-4 border border-brand text-brand text-xs font-bold tracking-widest uppercase hover:bg-brand hover:text-white transition-all">Get Directions</button>
+</div>
+<div class="hidden md:flex flex-1 items-center justify-center">
+<h4 class="text-[5rem] font-serif italic text-paper/85 drop-shadow-lg select-none">37 Ultimo Road</h4>
+</div>
+</div>
+</section>
+<!-- END: Location Section -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-ink text-white pt-24 pb-12" data-purpose="main-footer">
+<div class="px-6 max-w-7xl mx-auto">
+<!-- Band 1: Logo -->
+<div class="border-b border-white/10 pb-12 mb-12 overflow-hidden">
+<h2 class="text-[10vw] font-serif font-black leading-none opacity-10 whitespace-nowrap tracking-tighter uppercase">COCO D'OR COCO D'OR</h2>
+</div>
+<!-- Band 2: 3-Column -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 mb-24">
+<div class="pr-12 border-r border-white/10">
+<p class="text-sm font-body text-white/60 leading-relaxed">
+            Leading the evolution of architectural hair design. Our studio is a sanctuary for those who value precision, luxury, and the art of the silhouette.
+          </p>
+</div>
+<div class="pr-12 border-r border-white/10 flex flex-col space-y-4">
+<a class="text-xs uppercase tracking-[0.2em] font-bold hover:text-brand transition-colors" href="#">Our Ethos</a>
+<a class="text-xs uppercase tracking-[0.2em] font-bold hover:text-brand transition-colors" href="#services">Pricing Structure</a>
+<a class="text-xs uppercase tracking-[0.2em] font-bold hover:text-brand transition-colors" href="#booking">Member Access</a>
+<a class="text-xs uppercase tracking-[0.2em] font-bold hover:text-brand transition-colors" href="#">Careers</a>
+</div>
+<div class="flex flex-col space-y-4">
+<div class="text-brand text-xs font-bold tracking-widest mb-2">CONNECT</div>
+<a class="text-sm font-body hover:text-brand transition-colors" href="#">instagram.com/cocodor_salon</a>
+<a class="text-sm font-body hover:text-brand transition-colors" href="#">+61 (02) 9000 8888</a>
+<a class="text-sm font-body hover:text-brand transition-colors" href="#">booking@cocodor.com.au</a>
+</div>
+</div>
+<!-- Band 3: Copyright -->
+<div class="flex flex-col md:flex-row justify-between items-center text-[0.6rem] uppercase tracking-[0.3em] font-bold text-white/30 space-y-4 md:space-y-0">
+<div>© 2026 COCO D'OR SYDNEY</div>
+<div class="flex space-x-6">
+<a class="hover:text-brand" href="#">PRIVACY</a>
+<a class="hover:text-brand" href="#">TERMS</a>
+</div>
+<div class="italic">Prices updated March 2026</div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+<!-- BEGIN: Floating Elements -->
+<div class="fixed bottom-6 left-6 flex flex-col space-y-4 z-50">
+<!-- WhatsApp -->
+<a class="w-12 h-12 bg-[#25D366] text-white flex items-center justify-center rounded-sm shadow-xl hover:scale-110 transition-transform" href="#">
+<svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+</a>
+<!-- IG Pill -->
+<a class="w-12 h-12 bg-ink text-white flex items-center justify-center rounded-sm shadow-xl hover:scale-110 transition-transform" href="#">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+<div class="fixed bottom-20 right-[-30px] rotate-90 z-50">
+<a class="bg-brand text-ink text-xxs font-bold tracking-[0.3em] px-8 py-3 rounded-sm shadow-xl hover:bg-brand/90 transition-colors uppercase" href="#booking">BOOK NOW</a>
+</div>
+<!-- END: Floating Elements -->
+<script data-purpose="scroll-interactivity">
+    // Scroll indicator line
+    window.onscroll = function() {
+      let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      let scrolled = (winScroll / height) * 100;
+      document.getElementById("scroll-indicator").style.width = scrolled + "%";
+    };
+  </script>
+</body></html>
